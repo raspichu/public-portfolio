@@ -3,7 +3,6 @@
 // Wait for ready
 $(document).ready(function () {
     let nameDomain = window.location.hostname.split('.')[0];
-    // Uppercase nameDomain
     $('.name').text(nameDomain);
 
     async function start() {
